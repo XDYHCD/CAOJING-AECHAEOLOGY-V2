@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>古冈身挖掘遗址</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="title"><h1>古冈身<br>挖掘遗址</h1></section>
+    <section class="dig-card">
+      <img src="./public/land.png" class="land-img" alt="岩层图">
+      <canvas id="digCanvas"></canvas>
+      <img src="./public/relic1.png" class="relic relic1" alt="遗迹1">
+      <img src="./public/relic2.png" class="relic relic2" alt="遗迹2">
+      <img src="./public/relic3.png" class="relic relic3" alt="遗迹3">
+    </section>
+    <section class="info">
+      <div><span>当前岩层</span><strong id="layerName">沙土层</strong></div>
+      <div><span>完成度</span><strong id="progressText">0/3</strong></div>
+    </section>
+    <section class="tool-box">
+      <img src="./public/bag.png" class="bag" alt="考古工具包">
+      <button class="tool active" data-tool="tool1"><img src="./public/tool1.png" alt="工具1"></button>
+      <button class="tool" data-tool="tool2"><img src="./public/tool2.png" alt="工具2"></button>
+      <button class="tool" data-tool="tool3"><img src="./public/tool3.png" alt="工具3"></button>
+    </section>
+    <button id="restartBtn" class="btn">重新开始</button>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
